@@ -9,6 +9,7 @@ Cognitive Behavioral Therapy is a form of psychotherapy that helps people identi
 Cognitive Behavioral Therapy (CBT) has been used to treat depression, anxiety, and other mental health challenges for decades. But with the emergence of long COVID fatigue, an increasingly common symptom of post-COVID syndrome, it’s becoming clear that CBT can also be effective in helping those struggling with this condition. Long COVID fatigue is defined as prolonged tiredness or exhaustion that lasts longer than a month following acute infection. It tends to have a detrimental effect on quality of life and can cause physical, psychological and emotional suffering. 
 
 **Here we will discuss how Cognitive Behavioral Therapy can help in managing long COVID fatigue symptoms. **
+
 **How Does Cognitive Behavioral Therapy Work?** 
 Cognitive Behavioral Therapy works by recognizing that our thoughts, feelings and behaviors can all interact in ways that keep us stuck in negative patterns. By learning to identify, challenge and change these patterns, CBT helps people become aware of their own thought processes and how they may be contributing to long COVID fatigue. It also provides strategies for more effective problem-solving and coping skills. 
 
